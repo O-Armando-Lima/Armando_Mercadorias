@@ -1,0 +1,149 @@
+* {
+    margin-left:  0px;
+    margin-right: 0px;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    font-family: "Comic Neue", sans-serif;
+}
+
+header {
+    
+    background-color: #243a69;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 20px;
+
+
+    #txtBusca {
+    float: left;
+    background-color: white;
+    padding-left: 5px;
+    font-size: 18px;
+    border: none;
+    height: 40px;
+    width: 190px;
+    }
+
+    #btnBusca {
+    border: none;
+    float: left;
+    height: 40px;
+    border-radius: 0 7px 7px 0;
+    width: 70px;
+    font-weight: bold;
+    background: white;
+    }
+}
+
+div.cabecalho_superior {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+div.cabecalho_subtitulos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+div.cabecalho_subtitulos a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+div.cabecalho_subtitulos a:hover {
+    background-color: #0194be;
+}
+
+body {
+    margin: 0;
+    background-color: #424e5e;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 60px;
+}
+
+section.destaques {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+section.tecnologia {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+section.construcao {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+section.esportes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+a.card-link {
+  display: flex;
+  text-decoration: none;
+  color: inherit;
+}   
+
+.card {
+    border: 2px solid #777777;
+    border-radius: 5px;
+    width: 250px;
+    padding: 15px 0;
+    
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #7a959e;
+}
+.card img {
+    width: 100px;
+    border-radius: 5px;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    color: white;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.card div {
+    font-size: 1.5rem;
+    display: flex;
+    gap: 15px;
+    align-items: baseline;
+}
+
+.card div span.price {
+    font-size: 2.5rem;
+}
+
+.card span.parcelamento {
+    font-size: 0.9rem;
+}
